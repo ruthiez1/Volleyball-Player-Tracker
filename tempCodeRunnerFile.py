@@ -1,0 +1,1 @@
+python3 main.py --input clip.mov --output output.mp4
